@@ -8,7 +8,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amertos/Amertos/main/about_dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/Amertos/Amertos/main/about.svg" alt="Amer Biberović — full-stack developer from Novi Pazar, Serbia. Builds fast web apps, AI tools and security labs. Wins: Game Dev Hackathon (Asylum: Echoes of Fear), Ideja – Akcija – Inovacija (Feynit), Vibe Coding Hackathon (Team Nikaja)." />
+    <img width="100%" src="https://raw.githubusercontent.com/Amertos/Amertos/main/about.svg" alt="Amer Biberović — full-stack developer from Novi Pazar, Serbia. Builds fast web apps, AI tools and security labs. Wins: Game Dev Hackathon (Asylum: Echoes of Fear), Ideja – Akcija – Inovacija (Feynit), Vibe Coding Hackathon (Team Hikaja)." />
   </picture>
 </div>
 
