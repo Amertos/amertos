@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 114 60" width="114" height="60" role="img" aria-label="EMAIL">
+  <style>
+    .hov-lift{transition:transform .2s ease}
+    .hov-glow{opacity:0;transition:opacity .25s ease}
+    .lab{transition:fill .2s ease}
+    svg:hover .hov-lift{transform:translateY(-3px)}
+    svg:hover .hov-glow{opacity:1}
+    svg:hover .lab{fill:#FFFFFF}
+  </style>
+  <defs>
+    <linearGradient id="plumGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B2139"/><stop offset="1" stop-color="#1D1628"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8B26C"/><stop offset="1" stop-color="#D08B41"/>
+    </linearGradient>
+    <linearGradient id="shineG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="bs" x="-20%" y="-30%" width="140%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="glowF" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="bodyClip"><rect x="1.5" y="7" width="111" height="48" rx="14"/></clipPath>
+  </defs>
+  <g class="hov-lift">
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.06s" dur="0.35s" fill="freeze"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;0.01;0.038;0.18;0.21;1" dur="5.0s" begin="0.67s" repeatCount="indefinite"/>
+        <rect x="1.5" y="11" width="111" height="48" rx="14" fill="#2A1B12" opacity="0.28" filter="url(#bs)"/>
+        <rect x="1.5" y="7" width="111" height="48" rx="14" fill="url(#plumGrad)" stroke="#3D3049" stroke-width="1.2"/>
+        <rect x="3" y="8.5" width="108" height="45" rx="12.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+        <g transform="translate(27 31)"><g stroke="#DFA058" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="-9" y="-6.6" width="18" height="13.2" rx="3"/><path d="M -8 -5 L 0 1.6 L 8 -5"/></g></g>
+        <path class="lab" d="M1.1 0V-8.8H7.6V-7.3H2.9V-1.5H7.8V0ZM2.8 -3.7V-5.2H7.1V-3.7Z M10.9 0V-8.8H12.4L16.2 -2.5H15.4L19.1 -8.8H20.6L20.6 0H18.9L18.9 -6.1H19.2L16.2 -1H15.3L12.2 -6.1H12.6V0Z M23 0 27 -8.8H28.8L32.7 0H30.8L27.5 -7.8H28.2L24.9 0ZM24.9 -1.9 25.4 -3.4H30L30.5 -1.9Z M35.1 0V-8.8H36.9V0Z M40.5 0V-8.8H42.4V-1.5H46.8V0Z" transform="translate(47.0 35.4)" fill="#EFE5D6"/>
+        <!-- shine premaz (klizi kroz telo) -->
+        <g clip-path="url(#bodyClip)">
+          <rect x="-60" y="0" width="46" height="60" fill="url(#shineG)" transform="skewX(-18)" opacity="0.9">
+            <animateTransform attributeName="transform" type="translate" values="-70 0;-70 0;144 0;144 0" keyTimes="0;0.0260;0.1340;1" dur="5.0s" begin="0.67s" repeatCount="indefinite" additive="sum"/>
+          </rect>
+        </g>
+        <!-- svetleci prsten (pulsira u talasu) -->
+        <rect x="0.5" y="6" width="113" height="50" rx="16" fill="none" stroke="#DFA058" stroke-width="2.2" opacity="0" filter="url(#glowF)">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.01;0.038;0.18;0.21;1" dur="5.0s" begin="0.67s" repeatCount="indefinite"/>
+        </rect>
+        <!-- hover prsten (CSS :hover, radi kada je SVG ucitan direktno) -->
+        <rect class="hov-glow" x="0.5" y="6" width="113" height="50" rx="16" fill="none" stroke="#DFA058" stroke-width="2.4" filter="url(#glowF)"/>
+      </g>
+    </g>
+  </g>
+</svg>

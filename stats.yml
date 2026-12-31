@@ -1,0 +1,60 @@
+name: Refresh profile stats
+
+on:
+  schedule:
+    - cron: "23 5 * * *" # svaki dan oko 05:23 UTC
+  workflow_dispatch: # rucno pokretanje iz Actions taba
+  push:
+    paths:
+      - "scripts/fetch_stats.py"
+      - "scripts/make_stats_banner.py"
+      - "scripts/update_readme_alt.py"
+      - "scripts/stats_data.json"
+      - "scripts/fonts/Montserrat.ttf"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install fonttools
+        run: pip install fonttools
+
+      - name: Fetch stats from GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_stats.py
+
+      - name: Rebuild stats.svg (light)
+        run: python scripts/make_stats_banner.py
+
+      - name: Rebuild stats_dark.svg (dark)
+        run: python scripts/make_stats_banner.py --dark
+
+      - name: Update README alt text
+        run: python scripts/update_readme_alt.py
+
+      - name: Commit changes
+        run: |
+          git add stats.svg stats_dark.svg scripts/stats_data.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile stats"
+          git push

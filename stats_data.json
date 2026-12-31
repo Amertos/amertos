@@ -1,0 +1,40 @@
+{
+  "user": "Amertos",
+  "stars": 33,
+  "forks": 0,
+  "commits": 195,
+  "repos": 42,
+  "followers": 4,
+  "languages": [
+    {
+      "name": "TypeScript",
+      "bytes": 1398679,
+      "pct": 52.2
+    },
+    {
+      "name": "Python",
+      "bytes": 516788,
+      "pct": 19.3
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 497154,
+      "pct": 18.6
+    },
+    {
+      "name": "CSS",
+      "bytes": 125438,
+      "pct": 4.7
+    },
+    {
+      "name": "HTML",
+      "bytes": 124041,
+      "pct": 4.6
+    },
+    {
+      "name": "Java",
+      "bytes": 11626,
+      "pct": 0.4
+    }
+  ]
+}

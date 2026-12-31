@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 60" width="164" height="60" role="img" aria-label="ShortStream">
+  <style>
+    .hov-lift{transition:transform .2s ease}
+    .hov-glow{opacity:0;transition:opacity .25s ease}
+    .lab{transition:fill .2s ease}
+    svg:hover .hov-lift{transform:translateY(-3px)}
+    svg:hover .hov-glow{opacity:1}
+    svg:hover .lab{fill:#FFFFFF}
+  </style>
+  <defs>
+    <linearGradient id="plumGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2B2139"/><stop offset="1" stop-color="#1D1628"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8B26C"/><stop offset="1" stop-color="#D08B41"/>
+    </linearGradient>
+    <linearGradient id="shineG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="bs" x="-20%" y="-30%" width="140%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="glowF" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="bodyClip"><rect x="1.5" y="7" width="161" height="48" rx="14"/></clipPath>
+  </defs>
+  <g class="hov-lift">
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.42s" dur="0.35s" fill="freeze"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;0.01;0.038;0.18;0.21;1" dur="5.0s" begin="1.99s" repeatCount="indefinite"/>
+        <rect x="1.5" y="11" width="161" height="48" rx="14" fill="#2A1B12" opacity="0.28" filter="url(#bs)"/>
+        <rect x="1.5" y="7" width="161" height="48" rx="14" fill="url(#plumGrad)" stroke="#3D3049" stroke-width="1.2"/>
+        <rect x="3" y="8.5" width="158" height="45" rx="12.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+        <g transform="translate(27 31)"><rect x="-4.6" y="-4.6" width="9.2" height="9.2" fill="#DFA058" transform="rotate(45)"/></g>
+        <path class="lab" d="M3.9 0.1Q2.9 0.1 1.9 -0.2Q1 -0.4 0.4 -0.9L1 -2.3Q1.6 -1.9 2.3 -1.6Q3.1 -1.3 3.9 -1.3Q4.6 -1.3 4.9 -1.5Q5.3 -1.6 5.5 -1.9Q5.7 -2.1 5.7 -2.4Q5.7 -2.8 5.4 -3Q5.2 -3.2 4.7 -3.4Q4.2 -3.5 3.7 -3.6Q3.1 -3.7 2.6 -3.9Q2 -4.1 1.6 -4.3Q1.1 -4.6 0.9 -5.1Q0.6 -5.5 0.6 -6.2Q0.6 -7 1 -7.6Q1.4 -8.2 2.2 -8.5Q3 -8.9 4.2 -8.9Q5 -8.9 5.8 -8.7Q6.6 -8.5 7.2 -8.1L6.6 -6.7Q6 -7.1 5.4 -7.2Q4.7 -7.4 4.2 -7.4Q3.5 -7.4 3.1 -7.3Q2.7 -7.1 2.6 -6.9Q2.4 -6.6 2.4 -6.3Q2.4 -5.9 2.7 -5.7Q2.9 -5.5 3.4 -5.4Q3.9 -5.2 4.4 -5.1Q5 -5 5.5 -4.8Q6.1 -4.6 6.5 -4.4Q7 -4.1 7.2 -3.7Q7.5 -3.2 7.5 -2.5Q7.5 -1.8 7.1 -1.2Q6.7 -0.6 5.9 -0.2Q5.1 0.1 3.9 0.1Z M10.3 0V-9.3H12V-4.9L11.6 -5.4Q12 -6.1 12.7 -6.4Q13.3 -6.8 14.2 -6.8Q15 -6.8 15.6 -6.5Q16.3 -6.2 16.6 -5.5Q17 -4.9 17 -3.8V0H15.2V-3.6Q15.2 -4.4 14.9 -4.8Q14.5 -5.3 13.8 -5.3Q13.3 -5.3 12.9 -5.1Q12.5 -4.8 12.3 -4.4Q12 -4 12 -3.4V0Z M23.4 0.1Q22.3 0.1 21.5 -0.4Q20.7 -0.8 20.2 -1.6Q19.8 -2.4 19.8 -3.4Q19.8 -4.4 20.2 -5.1Q20.7 -5.9 21.5 -6.3Q22.3 -6.8 23.4 -6.8Q24.4 -6.8 25.2 -6.3Q26.1 -5.9 26.5 -5.1Q27 -4.4 27 -3.4Q27 -2.4 26.5 -1.6Q26.1 -0.8 25.2 -0.4Q24.4 0.1 23.4 0.1ZM23.4 -1.4Q23.9 -1.4 24.3 -1.6Q24.7 -1.8 25 -2.3Q25.2 -2.7 25.2 -3.4Q25.2 -4 25 -4.4Q24.7 -4.8 24.3 -5.1Q23.9 -5.3 23.4 -5.3Q22.9 -5.3 22.4 -5.1Q22 -4.8 21.8 -4.4Q21.5 -4 21.5 -3.4Q21.5 -2.7 21.8 -2.3Q22 -1.8 22.4 -1.6Q22.8 -1.4 23.4 -1.4Z M29.8 0V-6.7H31.5V-4.8L31.3 -5.4Q31.6 -6.1 32.2 -6.4Q32.9 -6.8 33.8 -6.8V-5.1Q33.7 -5.2 33.6 -5.2Q33.5 -5.2 33.4 -5.2Q32.6 -5.2 32.1 -4.7Q31.6 -4.2 31.6 -3.2V0Z M39.2 0.1Q38 0.1 37.4 -0.5Q36.7 -1.1 36.7 -2.2V-8.2H38.5V-2.3Q38.5 -1.8 38.7 -1.6Q39 -1.3 39.4 -1.3Q39.9 -1.3 40.2 -1.6L40.7 -0.3Q40.4 -0.1 40 -0Q39.6 0.1 39.2 0.1ZM35.7 -5.3V-6.7H40.2V-5.3Z M46.2 0.1Q45.2 0.1 44.3 -0.2Q43.3 -0.4 42.7 -0.9L43.4 -2.3Q43.9 -1.9 44.7 -1.6Q45.4 -1.3 46.2 -1.3Q46.9 -1.3 47.3 -1.5Q47.7 -1.6 47.9 -1.9Q48.1 -2.1 48.1 -2.4Q48.1 -2.8 47.8 -3Q47.5 -3.2 47 -3.4Q46.6 -3.5 46 -3.6Q45.5 -3.7 44.9 -3.9Q44.4 -4.1 43.9 -4.3Q43.5 -4.6 43.2 -5.1Q42.9 -5.5 42.9 -6.2Q42.9 -7 43.3 -7.6Q43.7 -8.2 44.5 -8.5Q45.3 -8.9 46.5 -8.9Q47.3 -8.9 48.1 -8.7Q48.9 -8.5 49.5 -8.1L48.9 -6.7Q48.3 -7.1 47.7 -7.2Q47.1 -7.4 46.5 -7.4Q45.9 -7.4 45.5 -7.3Q45.1 -7.1 44.9 -6.9Q44.7 -6.6 44.7 -6.3Q44.7 -5.9 45 -5.7Q45.3 -5.5 45.7 -5.4Q46.2 -5.2 46.7 -5.1Q47.3 -5 47.8 -4.8Q48.4 -4.6 48.8 -4.4Q49.3 -4.1 49.6 -3.7Q49.9 -3.2 49.9 -2.5Q49.9 -1.8 49.5 -1.2Q49.1 -0.6 48.3 -0.2Q47.5 0.1 46.2 0.1Z M55.2 0.1Q54.1 0.1 53.5 -0.5Q52.8 -1.1 52.8 -2.2V-8.2H54.6V-2.3Q54.6 -1.8 54.8 -1.6Q55.1 -1.3 55.5 -1.3Q56 -1.3 56.3 -1.6L56.8 -0.3Q56.5 -0.1 56.1 -0Q55.7 0.1 55.2 0.1ZM51.8 -5.3V-6.7H56.3V-5.3Z M59.4 0V-6.7H61.1V-4.8L60.8 -5.4Q61.1 -6.1 61.8 -6.4Q62.5 -6.8 63.4 -6.8V-5.1Q63.3 -5.2 63.2 -5.2Q63.1 -5.2 63 -5.2Q62.2 -5.2 61.7 -4.7Q61.1 -4.2 61.1 -3.2V0Z M69.3 0.1Q68.2 0.1 67.4 -0.4Q66.5 -0.8 66.1 -1.6Q65.6 -2.4 65.6 -3.4Q65.6 -4.4 66 -5.1Q66.5 -5.9 67.3 -6.3Q68.1 -6.8 69.1 -6.8Q70.1 -6.8 70.9 -6.4Q71.6 -5.9 72.1 -5.2Q72.5 -4.4 72.5 -3.3Q72.5 -3.2 72.5 -3.1Q72.5 -2.9 72.5 -2.8H67V-3.9H71.6L70.9 -3.6Q70.9 -4.1 70.7 -4.5Q70.4 -5 70 -5.2Q69.6 -5.4 69.1 -5.4Q68.6 -5.4 68.2 -5.2Q67.8 -5 67.5 -4.5Q67.3 -4.1 67.3 -3.6V-3.3Q67.3 -2.7 67.6 -2.3Q67.8 -1.8 68.3 -1.6Q68.8 -1.3 69.4 -1.3Q69.9 -1.3 70.4 -1.5Q70.8 -1.7 71.1 -2L72.1 -1Q71.6 -0.5 70.9 -0.2Q70.2 0.1 69.3 0.1Z M79.5 0V-1.3L79.4 -1.6V-4Q79.4 -4.6 79 -5Q78.6 -5.4 77.7 -5.4Q77.2 -5.4 76.7 -5.2Q76.1 -5 75.8 -4.7L75.1 -6Q75.7 -6.4 76.4 -6.6Q77.2 -6.8 78 -6.8Q79.5 -6.8 80.3 -6.1Q81.1 -5.4 81.1 -3.9V0ZM77.4 0.1Q76.6 0.1 76 -0.2Q75.5 -0.4 75.2 -0.9Q74.9 -1.3 74.9 -1.9Q74.9 -2.5 75.2 -3Q75.4 -3.4 76.1 -3.7Q76.7 -3.9 77.7 -3.9H79.6V-2.8H77.9Q77.1 -2.8 76.9 -2.6Q76.6 -2.4 76.6 -2Q76.6 -1.6 76.9 -1.4Q77.2 -1.1 77.8 -1.1Q78.3 -1.1 78.7 -1.4Q79.2 -1.6 79.4 -2.1L79.6 -1.2Q79.4 -0.6 78.8 -0.2Q78.3 0.1 77.4 0.1Z M84.4 0V-6.7H86.1V-4.9L85.8 -5.4Q86.1 -6.1 86.7 -6.4Q87.4 -6.8 88.2 -6.8Q89.1 -6.8 89.8 -6.3Q90.5 -5.9 90.8 -4.9L90.1 -5.1Q90.4 -5.9 91.2 -6.3Q91.9 -6.8 92.9 -6.8Q93.7 -6.8 94.3 -6.5Q94.9 -6.2 95.3 -5.5Q95.6 -4.9 95.6 -3.8V0H93.9V-3.6Q93.9 -4.4 93.5 -4.8Q93.2 -5.3 92.5 -5.3Q92 -5.3 91.7 -5.1Q91.3 -4.8 91.1 -4.4Q90.9 -4 90.9 -3.4V0H89.1V-3.6Q89.1 -4.4 88.8 -4.8Q88.4 -5.3 87.8 -5.3Q87.3 -5.3 86.9 -5.1Q86.6 -4.8 86.3 -4.4Q86.1 -4 86.1 -3.4V0Z" transform="translate(47.0 35.4)" fill="#EFE5D6"/>
+        <!-- shine premaz (klizi kroz telo) -->
+        <g clip-path="url(#bodyClip)">
+          <rect x="-60" y="0" width="46" height="60" fill="url(#shineG)" transform="skewX(-18)" opacity="0.9">
+            <animateTransform attributeName="transform" type="translate" values="-70 0;-70 0;194 0;194 0" keyTimes="0;0.0260;0.1340;1" dur="5.0s" begin="1.99s" repeatCount="indefinite" additive="sum"/>
+          </rect>
+        </g>
+        <!-- svetleci prsten (pulsira u talasu) -->
+        <rect x="0.5" y="6" width="163" height="50" rx="16" fill="none" stroke="#DFA058" stroke-width="2.2" opacity="0" filter="url(#glowF)">
+          <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.01;0.038;0.18;0.21;1" dur="5.0s" begin="1.99s" repeatCount="indefinite"/>
+        </rect>
+        <!-- hover prsten (CSS :hover, radi kada je SVG ucitan direktno) -->
+        <rect class="hov-glow" x="0.5" y="6" width="163" height="50" rx="16" fill="none" stroke="#DFA058" stroke-width="2.4" filter="url(#glowF)"/>
+      </g>
+    </g>
+  </g>
+</svg>
